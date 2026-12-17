@@ -8,6 +8,12 @@
   <meta name="theme-color" content="#101d24">
   <title>Dusk Leap · Privacy &amp; Support</title>
   <link rel="stylesheet" href="site.css">
+<script>
+  const lang = new URLSearchParams(location.search).get("lang");
+  if (["en","tr","de","fr","nl"].includes(lang)) {
+    location.replace("privacy-"+lang+".html"+(location.hash==="#support"?"#support":"#privacy"));
+  }
+</script>
 </head>
 <body>
 <header class="masthead">
@@ -17,6 +23,8 @@
 <main>
   <article id="privacy">
     <h1>Privacy policy</h1>
+    <p>Dusk 1.2 · Privacy and support<br><a hreflang="en" lang="en"  href="privacy-en.html#privacy">English</a> · <a hreflang="tr" lang="tr"  href="privacy-tr.html#privacy">Türkçe</a> · <a hreflang="de" lang="de"  href="privacy-de.html#privacy">Deutsch</a> · <a hreflang="fr" lang="fr"  href="privacy-fr.html#privacy">Français</a> · <a hreflang="nl" lang="nl"  href="privacy-nl.html#privacy">Nederlands</a></p>
+    <h2>Version 1.0.x</h2>
     <p class="effective">Effective November 16, 2026</p>
     <p>This policy explains how <cite>Dusk Leap: A Frog’s Tale</cite> handles data. Ad Astra Desk is the contact for privacy and player support.</p>
 
